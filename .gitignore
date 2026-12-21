@@ -1,0 +1,13 @@
+# jasonellis-lab44 local ignores (42ac36)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+*.log
+.coverage
+.ruff_cache/
