@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quick-log-tailer"
+version = "0.2.8"
+description = "Lightweight Python CLI utility (42ac36) for log tailer with clean stdout formatting."
+authors = [{ name = "jasonellis-lab44" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
